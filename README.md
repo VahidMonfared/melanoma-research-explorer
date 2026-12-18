@@ -1,6 +1,6 @@
 # Melanoma Research Explorer — Survival, Explainable AI & R&D Analytics
 
-**An interactive clinical-data research demonstration by Vahid Monfared**
+**An interactive clinical-data research platform by Vahid Monfared**
 
 [Open the live dashboard (GitHub Pages)](https://vahidmonfared.github.io/melanoma-research-explorer/)
 
@@ -16,7 +16,7 @@ Explore how historical melanoma clinical features relate to tumor thickness, mel
 
 ## Explore the dashboard
 
-| Module | What it demonstrates |
+| Module | Scope and methods |
 |---|---|
 | Executive summary and dataset | Study objective, cohort composition, data dictionary, limitations and interactive raw-data preview |
 | Statistical analysis | Distribution and normality checks, Welch test, Mann–Whitney, effect sizes, Kaplan–Meier curves and Cox proportional hazards |
@@ -39,6 +39,6 @@ Download or clone the repository and open `index.html` in a modern browser. The 
 
 ## Important limitations
 
-Educational and research demonstration only. Historical single-center cohort, modest sample size, no independent contemporary validation, no genomic features, no treatment-effect or causal inference, and no proven mortality reduction, clinical benefit or actual efficiency improvement. Other-cause deaths are censored for cause-specific net-risk modeling; net risk is not cumulative incidence accounting for competing risks. Do not use it for patient management.
+Study limitations include a historical single-center cohort, modest sample size, no independent contemporary validation, no genomic features, no treatment-effect or causal inference, and no proven mortality reduction, clinical benefit or actual efficiency improvement. Other-cause deaths are censored for cause-specific net-risk modeling; net risk is not cumulative incidence accounting for competing risks. Do not use it for patient management.
 
 The dashboard was created with AI-assisted coding. It is not affiliated with or endorsed by a diagnostic test manufacturer.
